@@ -1,0 +1,20 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+artifacts/
+logs/
+*.log
+
+# EF / DataProtection keys
+DataProtection-Keys/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.env
+
+# OS
+.DS_Store
+Thumbs.db
